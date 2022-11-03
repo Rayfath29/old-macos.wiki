@@ -3,5 +3,7 @@
 We have all versions of macOS 10, 
 as well as some older MacOS.
 
-Please note that, we do not responsible if the links were down, not updated for a while
+***
+
+Please be aware that we are not responsible if the links go down or are not updated for an extended period of time.
 
